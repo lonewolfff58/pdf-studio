@@ -1,2 +1,11 @@
-# pdf-studio
-First release of PDF Studio. - Convert files to PDF, PDF to Word and JPG - Merge, remove, extract and rotate pages - Compress, protect and unlock PDFs  Windows only. LibreOffice is needed for Office files.
+
+# PDF Studio
+Free desktop PDF tools by Lonewolf.
+
+## Features
+Convert, merge, remove/extract/rotate pages, compress,
+protect/unlock, PDF to Word and JPG.
+
+## Download
+Get PDFStudio.exe from the Releases page.
+LibreOffice is needed for Office files.
