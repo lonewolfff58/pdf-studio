@@ -1,0 +1,21 @@
+# Core dependencies (required)
+customtkinter>=6.0.0
+pillow>=10.0.0
+pypdf>=5.0.0
+openpyxl>=3.1.0
+cryptography>=42.0.0
+
+# Strongly recommended (previews, drag-and-drop, PDF to Word, XPS/EPUB/FB2)
+pypdfium2>=4.0.0
+tkinterdnd2>=0.4.0
+pdf2docx>=0.5.8
+pymupdf>=1.24.0
+
+# Optional free & open-source engines
+# pillow-heif     # iPhone / modern smartphone .heic & .heif photos
+# extract-msg     # Microsoft Outlook .msg emails
+# docx2pdf        # Optional Microsoft Word engine for .docx -> .pdf (Windows/macOS)
+# markdown        # Optional enhanced Markdown renderer (built-in fallback included)
+
+# Optional: build standalone Windows executable
+# pyinstaller>=6.0.0
